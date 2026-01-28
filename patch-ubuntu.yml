@@ -1,0 +1,9 @@
+---
+- name: Patch Ubuntu Servers
+  hosts: ubuntu_servers
+  become: yes
+  serial: 1
+
+  roles:
+    - patching
+
